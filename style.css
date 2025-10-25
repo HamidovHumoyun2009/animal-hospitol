@@ -486,6 +486,7 @@
 .order {
     margin-bottom: 247px;
 }
+
 .order_div {
     background-image: url(./img/Rectangle\ 29.png);
     background-repeat: no-repeat;
@@ -552,9 +553,9 @@
 .footer {
     background-color: #FFFFFF;
     padding: 60px 0 30px;
-     border: 1px solid rgba(235, 235, 235, 1);
+    border: 1px solid rgba(235, 235, 235, 1);
     background-color: rgba(243, 243, 243, 1);
-    
+
 }
 
 .footer-content {
@@ -563,7 +564,7 @@
     align-items: flex-start;
     gap: 80px;
     margin-bottom: 50px;
-   
+
 }
 
 .footer-logo {
@@ -665,7 +666,7 @@
     list-style: none;
     margin-right: 18px;
     margin-bottom: 33px;
-    
+
 }
 
 .title_title {
@@ -681,7 +682,7 @@
 .title_link-3 {
     color: rgba(51, 51, 51, 1);
     text-decoration: none;
-} 
+}
 
 .title_text-1 {
     width: 638px;
@@ -711,8 +712,9 @@
     width: 640px;
     color: rgba(148, 148, 148, 1);
     margin-bottom: 64px;
-} 
-.home_link-2{
+}
+
+.home_link-2 {
     margin-bottom: 333px;
 }
 
@@ -727,6 +729,7 @@
 .registor {
     margin-bottom: 187px;
 }
+
 .registor_div {
     display: flex;
 }
@@ -765,7 +768,7 @@
 }
 
 .registor-btn {
-     width: 226px;
+    width: 226px;
     height: 50px;
     background-color: rgba(0, 0, 0, 1);
     color: white;
@@ -776,4 +779,37 @@
     position: absolute;
     top: 64px;
     left: 500px;
+}
+
+.text-2 {
+    position: relative;
+    display: inline-block;
+    padding: 15px 36px 16px 63px;
+    background-color: #333333;
+    border-radius: 5px;
+    background-color: rgba(120, 192, 222, 1);
+    color: #fff;
+    margin-top: 35px;
+
+}
+
+.text-2::before {
+    content: "";
+    position: absolute;
+    top: 14px;
+    left: 35px;
+    bottom: 15px;
+    right: 128px;
+    display: inline-block;
+    width: 21px;
+    height: 21px;
+    background-image: url(images/document\ 1\ \(2\).png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.faq_title {
+    color: rgba(51, 51, 51, 1);
+    font-size: 70px;
+    line-height: 64px;
 }
